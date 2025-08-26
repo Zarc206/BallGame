@@ -1,3 +1,4 @@
+alert("hello")
 var canvas = document.getElementById("frame");
 var ctx = canvas.getContext('2d');
 var layers = [[],[],[],[],[],[],[],[],[]];
@@ -314,7 +315,6 @@ socket.emit('start')
         }
     }
     for(let i = 0; i <playerDrawings.length; i++){
-        console.log(playerDrawings[i].rotate)
 
             ctx.translate(playerDrawings[i].x + playerDrawings[i].w/2 - mainCamera.x,playerDrawings[i].y + playerDrawings[i].h/2 - mainCamera.y)
             ctx.rotate(playerDrawings[i].rotate);
